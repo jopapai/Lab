@@ -1,0 +1,506 @@
+										<!DOCTYPE html>
+					<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Site institucional moderno inspirado no Laboratório Simões, com história, produtos, qualidade, eventos e contato." />
+  <meta name="theme-color" content="#0c6b55" />
+  <title>Laboratório Simões | Tradição, natureza e inovação</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Laboratório Simões - início">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="leaf leaf-a"></span>
+          <span class="leaf leaf-b"></span>
+          <span class="drop"></span>
+        </span>
+        <span class="brand-copy">
+          <strong>LabSimões</strong>
+          <small>desde 1916</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Início</a>
+        <a href="#quem-somos">Quem Somos</a>
+        <a href="#historia">História</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#qualidade">Qualidade</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro e escuro">
+        <span class="sun" aria-hidden="true">☀</span>
+        <span class="moon" aria-hidden="true">●</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <canvas id="particleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+
+      <div class="hero-grid container">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">Homeopáticos • Fitoterápicos • Cosméticos</span>
+          <h1>Tradição centenária com uma presença digital mais viva, técnica e memorável.</h1>
+          <p>
+            Uma releitura moderna para o Laboratório Simões: navegação direta, história em linha do tempo,
+            produtos filtráveis, interações visuais e contato rápido, preservando a essência de botica,
+            pesquisa e cuidado com bens naturais.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary magnet" href="#produtos">Conhecer linhas</a>
+            <a class="btn btn-ghost magnet" href="#historia">Ver trajetória</a>
+          </div>
+          <div class="trust-strip" aria-label="Destaques institucionais">
+            <span>Capital nacional</span>
+            <span>Qualidade</span>
+            <span>Pesquisa</span>
+            <span>Preservação histórica</span>
+          </div>
+        </div>
+
+        <aside class="hero-card tilt" data-reveal>
+          <div class="lab-panel">
+            <div class="panel-top">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="formula-visual" aria-hidden="true">
+              <div class="flask">
+                <div class="liquid"></div>
+                <div class="bubble b1"></div>
+                <div class="bubble b2"></div>
+                <div class="bubble b3"></div>
+              </div>
+              <div class="formula-lines">
+                <strong>Bens naturais</strong>
+                <span>+ pesquisa</span>
+                <span>+ controle de qualidade</span>
+                <span>= tradição que evolui</span>
+              </div>
+            </div>
+            <div class="mini-dashboard">
+              <div>
+                <small>Trajetória</small>
+                <strong><span class="stat-number" data-count="100" data-suffix="+">0</span> anos</strong>
+              </div>
+              <div>
+                <small>Área construída</small>
+                <strong><span class="stat-number" data-count="5380" data-suffix="">0</span> m²</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="quick-info container" aria-label="Resumo da empresa">
+      <article class="quick-card tilt" data-reveal>
+        <span class="quick-icon">✦</span>
+        <h3>Missão visual</h3>
+        <p>Comunicar natureza, ciência e confiança com uma interface mais atual, responsiva e dinâmica.</p>
+      </article>
+      <article class="quick-card tilt" data-reveal>
+        <span class="quick-icon">⌁</span>
+        <h3>Experiência</h3>
+        <p>Filtros, cards 3D, quiz de linhas, timeline deslizante, validação de formulário e microanimações.</p>
+      </article>
+      <article class="quick-card tilt" data-reveal>
+        <span class="quick-icon">◌</span>
+        <h3>Conteúdo</h3>
+        <p>História, frentes de atuação, produtos clássicos, endereço, SAC e aviso responsável sobre medicamentos.</p>
+      </article>
+    </section>
+
+    <section class="section about" id="quem-somos">
+      <div class="container two-col">
+        <div data-reveal>
+          <span class="section-kicker">Quem Somos</span>
+          <h2>Uma empresa que atravessou gerações sem abandonar a pesquisa.</h2>
+          <p class="lead">
+            Para se manter atuante ao longo de mais de um século, o Laboratório Simões apostou em inovação,
+            parcerias, qualificação de pessoas e atualização de produtos clássicos.
+          </p>
+          <p>
+            O conceito desta página preserva a vocação original: transformar bens naturais em soluções
+            apresentadas com clareza, rigor e linguagem acessível para profissionais, clientes e parceiros.
+          </p>
+        </div>
+
+        <div class="about-stack" data-reveal>
+          <article class="feature-card">
+            <span>01</span>
+            <h3>Homeopáticos</h3>
+            <p>Tradição farmacêutica com origem em uma farmácia homeopática fundada em Minas Gerais.</p>
+          </article>
+          <article class="feature-card">
+            <span>02</span>
+            <h3>Fitoterápicos</h3>
+            <p>Linhas conectadas ao uso de ativos vegetais e ao controle de qualidade industrial.</p>
+          </article>
+          <article class="feature-card">
+            <span>03</span>
+            <h3>Cosméticos</h3>
+            <p>Cuidados de uso cotidiano, como linhas capilares e produtos de higiene e bem-estar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-band" aria-label="Indicadores institucionais">
+      <div class="container stats-grid">
+        <div data-reveal>
+          <strong><span class="stat-number" data-count="1916">0</span></strong>
+          <span>ano de origem</span>
+        </div>
+        <div data-reveal>
+          <strong><span class="stat-number" data-count="1939">0</span></strong>
+          <span>chegada ao Rio</span>
+        </div>
+        <div data-reveal>
+          <strong><span class="stat-number" data-count="140" data-suffix="+">0</span></strong>
+          <span>colaboradores informados</span>
+        </div>
+        <div data-reveal>
+          <strong><span class="stat-number" data-count="4" data-suffix="">0</span></strong>
+          <span>frentes citadas</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section history" id="historia">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="section-kicker">História</span>
+          <h2>Da botica em Guarani ao endereço histórico na Praça da Bandeira.</h2>
+          <p>
+            Uma linha do tempo navegável mostra os marcos públicos da empresa e ajuda o visitante a entender
+            a evolução da marca sem transformar a página em um texto longo.
+          </p>
+        </div>
+
+        <div class="timeline-shell" data-reveal>
+          <button class="timeline-arrow" id="timelinePrev" aria-label="Ver marco anterior">‹</button>
+          <div class="timeline-track" id="timelineTrack" tabindex="0" aria-label="Linha do tempo horizontal">
+            <article class="timeline-card">
+              <span>1916</span>
+              <h3>Fundação em Minas Gerais</h3>
+              <p>Nasce a Farmácia Homeopática Simões, em Guarani, sob direção de Wistremundo Alves Simões.</p>
+            </article>
+            <article class="timeline-card">
+              <span>1939</span>
+              <h3>Transferência para o Rio</h3>
+              <p>A farmácia chega à Rua Pereira de Almeida, na Praça da Bandeira, preservando o caráter de botica.</p>
+            </article>
+            <article class="timeline-card">
+              <span>1939</span>
+              <h3>Laboratório W.A. Simões</h3>
+              <p>É fundado o Laboratório W.A. Simões, Simões e Cia. Ltda., ampliando a atuação industrial.</p>
+            </article>
+            <article class="timeline-card">
+              <span>1960</span>
+              <h3>Novas atividades</h3>
+              <p>Com colaboração do Dr. Waldemar Costa, a produção passa a incluir medicamentos veterinários.</p>
+            </article>
+            <article class="timeline-card">
+              <span>1987</span>
+              <h3>Laboratório Simões Ltda.</h3>
+              <p>A fusão com os laboratórios Iodo Suma e Farmavy dá origem à configuração atual da empresa.</p>
+            </article>
+            <article class="timeline-card">
+              <span>Hoje</span>
+              <h3>Tradição + controle</h3>
+              <p>A marca combina preservação histórica, produtos clássicos e mecanismos modernos de qualidade.</p>
+            </article>
+          </div>
+          <button class="timeline-arrow" id="timelineNext" aria-label="Ver próximo marco">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="produtos">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="section-kicker">Produtos</span>
+          <h2>Linhas organizadas para compra, consulta e relacionamento comercial.</h2>
+          <p>
+            A área de produtos foi desenhada para ser mais útil que uma vitrine estática: filtre por categoria,
+            busque por nome e abra detalhes em modal.
+          </p>
+        </div>
+
+        <div class="product-tools" data-reveal>
+          <label class="search-box">
+            <span>Buscar produto</span>
+            <input type="search" id="productSearch" placeholder="Ex.: Fimatosan, Pilogenio, Talco..." autocomplete="off" />
+          </label>
+          <div class="filter-pills" role="list" aria-label="Filtros de produto">
+            <button class="pill active" data-filter="todos">Todos</button>
+            <button class="pill" data-filter="fitoterapico">Fitoterápicos</button>
+            <button class="pill" data-filter="cosmetico">Cosméticos</button>
+            <button class="pill" data-filter="homeopatico">Homeopáticos</button>
+            <button class="pill" data-filter="classico">Clássicos</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="product-advisor" data-reveal>
+          <div>
+            <span class="section-kicker">Interação rápida</span>
+            <h3>Qual linha você quer destacar primeiro?</h3>
+            <p>Selecione uma intenção para o site sugerir uma área de vitrine.</p>
+          </div>
+          <div class="advisor-actions" role="group" aria-label="Escolha de intenção">
+            <button data-advisor="respiratorio">Respiratório</button>
+            <button data-advisor="capilar">Capilar</button>
+            <button data-advisor="tradicao">Tradição</button>
+            <button data-advisor="natural">Bens naturais</button>
+          </div>
+          <output id="advisorOutput" class="advisor-output">Escolha uma opção acima para ver uma sugestão.</output>
+        </div>
+
+        <p class="medical-note" data-reveal>
+          Medicamentos exigem orientação adequada. As informações desta demonstração são institucionais e não substituem
+          bula, prescrição, avaliação médica ou orientação farmacêutica.
+        </p>
+      </div>
+    </section>
+
+    <section class="section quality" id="qualidade">
+      <div class="container two-col">
+        <div data-reveal>
+          <span class="section-kicker">Qualidade</span>
+          <h2>Do cultivo à transformação: uma narrativa interativa para explicar o processo.</h2>
+          <p class="lead">
+            A seção abaixo substitui textos longos por etapas clicáveis. Em um projeto real, cada etapa pode receber fotos,
+            certificados, laudos, vídeos ou documentos regulatórios.
+          </p>
+
+          <div class="process-tabs" role="tablist" aria-label="Etapas do processo">
+            <button class="process-tab active" role="tab" aria-selected="true" data-process="cultivo">Cultivo</button>
+            <button class="process-tab" role="tab" aria-selected="false" data-process="pesquisa">Pesquisa</button>
+            <button class="process-tab" role="tab" aria-selected="false" data-process="manipulacao">Manipulação</button>
+            <button class="process-tab" role="tab" aria-selected="false" data-process="controle">Controle</button>
+          </div>
+
+          <article class="process-panel" id="processPanel" aria-live="polite">
+            <span>01</span>
+            <h3>Bens naturais selecionados</h3>
+            <p>Uma comunicação focada em origem, rastreabilidade e responsabilidade ambiental.</p>
+          </article>
+        </div>
+
+        <div class="quality-visual" data-reveal aria-hidden="true">
+          <div class="orbit">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="center-seal">
+            <strong>Q</strong>
+            <small>qualidade</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events" id="eventos">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="section-kicker">Eventos patrocinados</span>
+          <h2>Um espaço para aproximar marca, profissionais e comunidade.</h2>
+          <p>
+            O site original menciona eventos patrocinados. Aqui a área foi transformada em cards editoriais que podem
+            destacar ações, congressos, campanhas de saúde, treinamentos ou publicações.
+          </p>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card tilt" data-reveal>
+            <span class="event-date">01</span>
+            <h3>Educação técnica</h3>
+            <p>Cards para cursos, palestras, treinamentos de balcão, visitas técnicas e materiais para parceiros.</p>
+            <a href="#contato">Falar com a equipe</a>
+          </article>
+          <article class="event-card tilt" data-reveal>
+            <span class="event-date">02</span>
+            <h3>Campanhas sazonais</h3>
+            <p>Espaço visual para campanhas sobre uso responsável, cuidados respiratórios e bem-estar cotidiano.</p>
+            <a href="#produtos">Ver linhas</a>
+          </article>
+          <article class="event-card tilt" data-reveal>
+            <span class="event-date">03</span>
+            <h3>Memória da marca</h3>
+            <p>Galerias para resgatar embalagens, botica histórica, depoimentos e materiais institucionais antigos.</p>
+            <a href="#historia">Ver história</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" aria-label="Perguntas frequentes">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="section-kicker">Dúvidas rápidas</span>
+          <h2>Perguntas frequentes em formato acordeão.</h2>
+        </div>
+
+        <div class="accordion" data-reveal>
+          <article class="accordion-item open">
+            <button aria-expanded="true">O site vende medicamentos diretamente?</button>
+            <div class="accordion-content">
+              <p>Esta versão é institucional. Para venda, seria necessário implementar regras comerciais, farmacêuticas, estoque, privacidade e conformidade regulatória.</p>
+            </div>
+          </article>
+          <article class="accordion-item">
+            <button aria-expanded="false">Posso adicionar imagens reais dos produtos?</button>
+            <div class="accordion-content">
+              <p>Sim. A estrutura já está preparada para receber fotos oficiais, embalagens, PDFs de bula e páginas individuais por produto.</p>
+            </div>
+          </article>
+          <article class="accordion-item">
+            <button aria-expanded="false">O formulário já envia mensagens?</button>
+            <div class="accordion-content">
+              <p>Nesta demonstração, o formulário valida os dados e mostra uma confirmação visual. Para produção, conecte a um backend, CRM ou serviço de e-mail.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container contact-grid">
+        <div data-reveal>
+          <span class="section-kicker">Contato</span>
+          <h2>Endereço, SAC e formulário em uma área direta.</h2>
+          <p class="lead">
+            A seção de contato prioriza acesso rápido, cópia de dados e um formulário com validação visual.
+          </p>
+
+          <div class="contact-cards">
+            <article>
+              <span>Endereço</span>
+              <strong>Rua Pereira de Almeida, 90 a 104</strong>
+              <p>Praça da Bandeira, Rio de Janeiro - RJ<br>CEP: 20.260-100</p>
+              <button class="copy-action" data-copy="Rua Pereira de Almeida, 90 a 104, Praça da Bandeira, Rio de Janeiro - RJ, CEP 20260-100">Copiar endereço</button>
+            </article>
+            <article>
+              <span>SAC</span>
+              <strong>(21) 2157-5757</strong>
+              <p>Atendimento para informações institucionais e relacionamento.</p>
+              <button class="copy-action" data-copy="(21) 2157-5757">Copiar telefone</button>
+            </article>
+            <article>
+              <span>E-mail</span>
+              <strong>sac@labsimoes.com.br</strong>
+              <p>Canal para mensagens e solicitações.</p>
+              <button class="copy-action" data-copy="sac@labsimoes.com.br">Copiar e-mail</button>
+            </article>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate data-reveal>
+          <div class="form-glow" aria-hidden="true"></div>
+          <h3>Fale Conosco</h3>
+
+          <label>
+            Nome
+            <input type="text" name="nome" id="nome" placeholder="Seu nome" required minlength="3" />
+            <small class="field-error"></small>
+          </label>
+
+          <label>
+            E-mail
+            <input type="email" name="email" id="email" placeholder="voce@email.com" required />
+            <small class="field-error"></small>
+          </label>
+
+          <label>
+            Telefone
+            <input type="tel" name="telefone" id="telefone" placeholder="(21) 99999-9999" required />
+            <small class="field-error"></small>
+          </label>
+
+          <label>
+            Assunto
+            <select name="assunto" id="assunto" required>
+              <option value="">Selecione</option>
+              <option>Produtos</option>
+              <option>Eventos patrocinados</option>
+              <option>Comercial</option>
+              <option>SAC</option>
+            </select>
+            <small class="field-error"></small>
+          </label>
+
+          <label>
+            Mensagem
+            <textarea name="mensagem" id="mensagem" placeholder="Como podemos ajudar?" minlength="10" required></textarea>
+            <small class="field-error"></small>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Enviar demonstração</button>
+          <p class="form-note">Demonstração front-end: nenhuma mensagem é enviada sem integração posterior.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="leaf leaf-a"></span>
+            <span class="leaf leaf-b"></span>
+            <span class="drop"></span>
+          </span>
+          <span class="brand-copy">
+            <strong>LabSimões</strong>
+            <small>conceito moderno</small>
+          </span>
+        </a>
+        <p>Site demonstrativo inspirado em informações públicas do Laboratório Simões. Não é o site oficial.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="#quem-somos">Quem Somos</a>
+        <a href="#historia">História</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div>
+        <h4>Responsabilidade</h4>
+        <p>Informações sobre produtos não substituem bula, prescrição ou orientação profissional.</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>© <span id="currentYear"></span> Conceito de site para Lab Simões.</span>
+      <button id="backToTop">Voltar ao topo ↑</button>
+    </div>
+  </footer>
+
+  <dialog class="product-modal" id="productModal" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
